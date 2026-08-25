@@ -7,12 +7,20 @@
 <!-- ===== SEO: primary tags ===== -->
 <title>Proof of Concept & Systems Portfolio | Aedin Insight, LLC</title>
 <meta name="description" content="Selected open-source repositories, agentic AI frameworks, embedded clients, and system engineering proofs from Michael Morales & Aedin Insight, LLC.">
-<link rel="canonical" href="https://aedininsight.com/portfolio.html">
+<link rel="canonical" href="https://aedininsight.info/">
 <meta name="robots" content="index, follow">
 
 <!-- ===== Favicon ===== -->
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
+
+<!-- ===== SEO: Open Graph / social ===== -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aedin Insight, LLC">
+<meta property="og:title" content="Proof of Concept & Systems Portfolio | Aedin Insight, LLC">
+<meta property="og:description" content="Selected open-source repositories, agentic AI frameworks, embedded clients, and system engineering proofs from Michael Morales & Aedin Insight, LLC.">
+<meta property="og:url" content="https://aedininsight.info/">
+<meta name="twitter:card" content="summary">
 
 <!-- ===== Fonts ===== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,12 +28,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RZD0YCC6QE"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6C8HWKXF6P"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-RZD0YCC6QE');
+  gtag('config', 'G-6C8HWKXF6P');
 </script>
 
 <style>
@@ -378,17 +386,17 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 <!-- NAVIGATION -->
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="index.html" class="logo">
+    <a href="https://aedininsight.com/" class="logo">
       <span class="logo-mark mono">&gt;_</span>
       <span class="logo-text">Aedin Insight</span>
     </a>
     <nav class="nav-links">
-      <a href="index.html#services">Services</a>
-      <a href="architect.html">AaaS</a>
-      <a href="portfolio.html" style="color: var(--text);">Proof of Concept</a>
-      <a href="index.html#about">About</a>
+      <a href="https://aedininsight.com/#services">Services</a>
+      <a href="https://aedininsight.com/architect.html">AaaS</a>
+      <a href="/" style="color: var(--text);">Proof of Concept</a>
+      <a href="https://aedininsight.com/#about">About</a>
     </nav>
-    <a class="nav-cta mono" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener">
+    <a class="nav-cta mono" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener noreferrer">
       Book Architecture Review
     </a>
   </div>
@@ -403,7 +411,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     <p>
       A curated view of active systems, autonomous agentic frameworks, low-level embedded binaries, and production tools built by Michael Morales and Aedin Insight. We architect systems built to scale, self-optimize, and run lean.
     </p>
-    <a class="hero-meta-link mono" href="https://github.com/axion-project" target="_blank" rel="noopener">
+    <a class="hero-meta-link mono" href="https://github.com/axion-project" target="_blank" rel="noopener noreferrer">
       Explore GitHub profile directly (&rlarr; github.com/axion-project)
     </a>
   </section>
@@ -423,7 +431,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
         <span class="tech-tag">Agentic AI</span>
         <span class="tech-tag">Governance Protocols</span>
       </div>
-      <a class="hero-meta-link mono" href="https://github.com/axion-project/ORAC" target="_blank" rel="noopener">
+      <a class="hero-meta-link mono" href="https://github.com/axion-project/ORAC" target="_blank" rel="noopener noreferrer">
         Inspect ORAC Core Repository &rarr;
       </a>
     </div>
@@ -439,7 +447,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   <section class="cta-box">
     <h2>Need custom system architecture or AI integration?</h2>
     <p>We build production-grade agentic platforms, perform code due diligence, and design lean cloud infrastructure.</p>
-    <a class="nav-cta mono" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener" style="padding: 0.8rem 1.6rem; font-size: 0.95rem;">
+    <a class="nav-cta mono" href="https://calendly.com/aedificationis/meeting-with-michael-morales" target="_blank" rel="noopener noreferrer" style="padding: 0.8rem 1.6rem; font-size: 0.95rem;">
       Schedule a Strategy Session
     </a>
   </section>
@@ -610,7 +618,7 @@ function escapeHtml(str) {
 function renderCard(r) {
   const dot = LANG_COLORS[r.lang] || "#4b5563";
   return `
-    <a class="repo-card" href="https://github.com/axion-project/${r.name}" target="_blank" rel="noopener">
+    <a class="repo-card" href="https://github.com/axion-project/${r.name}" target="_blank" rel="noopener noreferrer">
       <div class="repo-card-top">
         <span class="repo-name mono">${escapeHtml(r.name)}</span>
         <span class="repo-arrow">&#8599;</span>
