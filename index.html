@@ -6,7 +6,7 @@
 
 <!-- ===== SEO: primary tags ===== -->
 <title>Proof of Concept & Systems Portfolio | Aedin Insight, LLC</title>
-<meta name="description" content="Selected open-source repositories, agentic AI frameworks, embedded clients, and system engineering proofs from Michael Morales & Aedin Insight, LLC.">
+<meta name="description" content="Governed, human-approved, inspectable AI systems proof from Michael Morales and Aedin Insight, LLC: Praetor, Pythia, mistral-code, ORAC, ai-mesh, and Page Notes.">
 <link rel="canonical" href="https://aedininsight.info/">
 <meta name="robots" content="index, follow">
 
@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aedin Insight, LLC">
 <meta property="og:title" content="Proof of Concept & Systems Portfolio | Aedin Insight, LLC">
-<meta property="og:description" content="Selected open-source repositories, agentic AI frameworks, embedded clients, and system engineering proofs from Michael Morales & Aedin Insight, LLC.">
+<meta property="og:description" content="Governed, human-approved, inspectable AI systems proof from Michael Morales and Aedin Insight, LLC: Praetor, Pythia, mistral-code, ORAC, ai-mesh, and Page Notes.">
 <meta property="og:url" content="https://aedininsight.info/">
 <meta name="twitter:card" content="summary">
 
@@ -336,6 +336,15 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .repo-lang { display: flex; align-items: center; gap: 0.4rem; }
 .lang-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
 
+
+/* ===== Approved proof cards ===== */
+.proof-section { margin-bottom: 3.5rem; }
+.proof-heading { font-family: var(--font-display); font-size: 1.6rem; margin-bottom: 0.5rem; }
+.proof-intro { color: var(--text-muted); max-width: 72ch; margin-bottom: 1.5rem; }
+.proof-status { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.75rem; }
+.proof-link { color: var(--accent); font-weight: 600; font-size: 0.92rem; }
+.proof-link:hover { text-decoration: underline; }
+
 /* ===== CTA Section ===== */
 .cta-box {
   margin-top: 4rem;
@@ -409,45 +418,62 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     <span class="eyebrow mono">// PROOF OF CONCEPT &amp; SYSTEMS INDEX</span>
     <h1>Architectural Execution &amp; Codebases</h1>
     <p>
-      A curated view of governed AI systems, embedded clients, and production tools built by Michael Morales and Aedin Insight. Private by design, human-approved, inspectable.
+      Governed AI systems built by Michael Morales and Aedin Insight. Private by design, human-approved, inspectable.
     </p>
     <a class="hero-meta-link mono" href="https://github.com/axion-project" target="_blank" rel="noopener noreferrer">
       Explore GitHub profile directly (&rlarr; github.com/axion-project)
     </a>
   </section>
 
-  <!-- FEATURED SPOTLIGHT -->
-  <section class="spotlight-section">
-    <div class="spotlight-card">
-      <span class="spotlight-badge mono">FLAGSHIP ARCHITECTURE</span>
-      <h2 class="spotlight-title">ORAC — governed private AI operations</h2>
-      <p class="spotlight-desc">
-        A control framework for deploying private LLM instances with constrained tools, human authority, and inspectable behavior. Minimum Command Protocol (MCP), operating on Civitas Machina ethical firmware.
-      </p>
-      <div class="spotlight-tags mono">
-        <span class="tech-tag">Python</span>
-        <span class="tech-tag">C / Assembly</span>
-        <span class="tech-tag">Rust Proxy</span>
-        <span class="tech-tag">Agentic AI</span>
-        <span class="tech-tag">Governance Protocols</span>
-      </div>
-      <a class="hero-meta-link mono" href="https://github.com/axion-project/ORAC" target="_blank" rel="noopener noreferrer">
-        Inspect ORAC Core Repository &rarr;
-      </a>
+  <!-- APPROVED PROOF CARDS -->
+  <section class="proof-section">
+    <h2 class="proof-heading">Inspectable proof, not promises</h2>
+    <p class="proof-intro">Six public systems showing governed execution, human approval, bounded agents, private deployment, local-first routing, and checkpoint-before-send design.</p>
+    <div class="repo-grid">
+      <article class="repo-card">
+        <div class="repo-card-top"><span class="repo-name mono">Praetor</span><span class="repo-arrow">&#8599;</span></div>
+        <p class="proof-status">Working codebase / reference architecture</p>
+        <p class="repo-desc">Praetor — AI execution with a policy layer. A Slack-native control plane that separates intent, orchestration, intelligence, and execution, so AI actions route through policy and permissions instead of around them.</p>
+        <a class="proof-link" href="https://github.com/axion-project/Praetor" target="_blank" rel="noopener noreferrer">Inspect the source &rarr;</a>
+      </article>
+      <article class="repo-card">
+        <div class="repo-card-top"><span class="repo-name mono">Pythia</span><span class="repo-arrow">&#8599;</span></div>
+        <p class="proof-status">Released plugin (v0.1.0)</p>
+        <p class="repo-desc">Pythia — nothing changes until you approve it. An AI assistant that shows its send-list, proposes edits as diffs, and applies only on your tap, with undo. The approval pattern professional firms need before AI touches client work.</p>
+        <a class="proof-link" href="https://github.com/axion-project/pythia" target="_blank" rel="noopener noreferrer">Inspect the source &rarr;</a>
+      </article>
+      <article class="repo-card">
+        <div class="repo-card-top"><span class="repo-name mono">mistral-code</span><span class="repo-arrow">&#8599;</span></div>
+        <p class="proof-status">Working tool</p>
+        <p class="repo-desc">mistral-code — an agent with fences. Workspace-confined, step-capped, confirmation-first coding agent. Built to demonstrate the controls — confinement, ceilings, approvals — that separate a governed agent from a liability.</p>
+        <a class="proof-link" href="https://github.com/axion-project/mistral-code" target="_blank" rel="noopener noreferrer">Inspect the source &rarr;</a>
+      </article>
+      <article class="repo-card">
+        <div class="repo-card-top"><span class="repo-name mono">ORAC</span><span class="repo-arrow">&#8599;</span></div>
+        <p class="proof-status">Framework</p>
+        <p class="repo-desc">ORAC — governed private AI operations. A control framework for deploying private LLM instances with constrained tools, human authority, schema-checked inputs and outputs, and hash-stamped audit logs.</p>
+        <a class="proof-link" href="https://github.com/axion-project/ORAC" target="_blank" rel="noopener noreferrer">Inspect the source &rarr;</a>
+      </article>
+      <article class="repo-card">
+        <div class="repo-card-top"><span class="repo-name mono">ai-mesh</span><span class="repo-arrow">&#8599;</span></div>
+        <p class="proof-status">Working daemon</p>
+        <p class="repo-desc">ai-mesh — local models, typed messages, no cloud by default. A lightweight routing daemon that lets small agents talk to local LLMs over Unix sockets with schema-checked messages. Proof that 'private by design' can be an architecture, not a promise.</p>
+        <a class="proof-link" href="https://github.com/axion-project/ai-mesh" target="_blank" rel="noopener noreferrer">Inspect the source &rarr;</a>
+      </article>
+      <article class="repo-card">
+        <div class="repo-card-top"><span class="repo-name mono">Page Notes</span><span class="repo-arrow">&#8599;</span></div>
+        <p class="proof-status">Packaged extension</p>
+        <p class="repo-desc">Page Notes — review before it leaves. A browser extension that turns pages into notes only after you preview, edit, and confirm, with banking/sign-in sites blocked by default and minimal permissions. The checkpoint pattern for firm knowledge work.</p>
+        <a class="proof-link" href="https://github.com/axion-project/page-notes-extension" target="_blank" rel="noopener noreferrer">Inspect the source &rarr;</a>
+      </article>
     </div>
   </section>
 
-  <!-- FILTER BAR -->
-  <div class="filter-bar" id="filter-bar"></div>
-
-  <!-- REPOSITORY GROUPS ROOT -->
-  <div id="repo-root"></div>
-
   <!-- CALL TO ACTION -->
   <section class="cta-box">
-    <h2>Need custom system architecture or AI integration?</h2>
+    <h2>Evaluating AI for your firm? Book a 15-minute call</h2>
     <p>I build governed AI systems, perform code due diligence, and design lean cloud infrastructure.</p>
-    <a class="nav-cta mono" href="https://calendly.com/aedificationis/meeting-with-michael-morales?utm_source=aedininsight-info&utm_medium=cta" target="_blank" rel="noopener noreferrer" style="padding: 0.8rem 1.6rem; font-size: 0.95rem;">
+    <a class="nav-cta mono" href="https://calendly.com/aedificationis/meeting-with-michael-morales?utm_source=aedininsight-info&utm_medium=proof-cards" target="_blank" rel="noopener noreferrer" style="padding: 0.8rem 1.6rem; font-size: 0.95rem;">
       Book a 15-minute call
     </a>
   </section>
@@ -463,216 +489,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 </footer>
 
 <script>
-/* ============================================================
-   CURATED REPOSITORY DATA
-   ============================================================ */
-const REPOS = [
-  // ---- Cognitive Core & Agentic Systems ----
-  { 
-    name: "ORAC", 
-    group: "Cognitive Core & Agentic AI", 
-    lang: "Python",
-    desc: "Minimum Command Protocol (MCP) for ORAC—a strategic control framework for deploying, governing, and safeguarding private LLM instances under sovereign AI operations.",
-    updated: "2025-08-02",
-    featured: true
-  },
-  { 
-    name: "ai-mesh", 
-    group: "Cognitive Core & Agentic AI", 
-    lang: "Python",
-    desc: "Decentralized agent communication and consensus mesh network enabling heterogeneous AI instances to execute distributed sub-tasks with verifiable state.",
-    updated: "2025-08-20"
-  },
-  { 
-    name: "orac_embedded_client", 
-    group: "Cognitive Core & Agentic AI", 
-    lang: "C",
-    desc: "Ultra-lean, high-performance C/Assembly API wrapper for connecting constrained edge and IoT Linux devices to the ORAC governed agentic engine.",
-    updated: "2025-08-07" 
-  },
-  { 
-    name: "Praetor", 
-    group: "Cognitive Core & Agentic AI", 
-    lang: "Shell",
-    desc: "Slack-native event orchestration and AI execution layer. Translates real-time team events into structured ORAC model invocations and system actions.",
-    updated: "2025-12-20" 
-  },
-  { 
-    name: "orac-proxy", 
-    group: "Cognitive Core & Agentic AI", 
-    lang: "Rust",
-    desc: "Memory-safe, low-latency Rust proxy layer performing request inspection, token limits, and rate management in front of live ORAC deployments.",
-    updated: "2025-08-23" 
-  },
-  { 
-    name: "THORAC", 
-    group: "Cognitive Core & Agentic AI", 
-    lang: "Python",
-    desc: "Agentic generative model framework and runtime companion within the Civitas Machina architecture line.",
-    updated: "2025-08-05" 
-  },
-  { 
-    name: "THORAC-INFRA", 
-    group: "Cognitive Core & Agentic AI", 
-    lang: "Python",
-    desc: "Infrastructure-as-Code and deployment pipeline tooling engineered for THORAC cluster provisioning.",
-    updated: "2025-08-07" 
-  },
-
-  // ---- Security & Model Governance ----
-  { 
-    name: "cerberus", 
-    group: "Security & Model Governance", 
-    lang: "Python",
-    desc: "The Three-Headed Guardian for Gemini—an agentic AI security layer proactively defending LLM endpoints, verifying runtime constraints, and preventing prompt injection.",
-    updated: "2025-07-27" 
-  },
-  { 
-    name: "code-review", 
-    group: "Security & Model Governance", 
-    lang: "Python",
-    desc: "Automated static analysis, DevSecOps compliance auditing, and AST inspection engine for evaluating code quality and security vulnerabilities in CI/CD pipelines.",
-    updated: "2025-08-18"
-  },
-
-  // ---- Systems Engineering & Performance ----
-  { 
-    name: "rust-neural-network", 
-    group: "Systems & Infrastructure", 
-    lang: "Rust",
-    desc: "Bare-metal neural network implementation written from scratch in Rust to optimize matrix mathematical operations and memory allocation speed.",
-    updated: "2025-08-15" 
-  },
-  { 
-    name: "contextflow", 
-    group: "Systems & Infrastructure", 
-    lang: "Python",
-    desc: "High-throughput context pipeline manager designed to parse, compress, and inject dynamic system memory into LLM context windows.",
-    updated: "2025-08-12" 
-  },
-  { 
-    name: "GitForge", 
-    group: "Systems & Infrastructure", 
-    lang: "Shell",
-    desc: "Automated repository creation and workflow utility for rapidly deploying enterprise-compliant project scaffolding.",
-    updated: "2026-01-05" 
-  },
-  { 
-    name: "github_cloner", 
-    group: "Systems & Infrastructure", 
-    lang: "Python",
-    desc: "Parallelized bulk cloning and synchronization engine for multi-repository backup and code audit workflows.",
-    updated: "2025-08-10" 
-  },
-
-  // ---- Web & Enterprise Platforms ----
-  { 
-    name: "aedininsight.info", 
-    group: "Enterprise & Web Platforms", 
-    lang: "HTML",
-    desc: "Digital Strategy Expert Firm platform engineered for high-speed delivery, clean aesthetic design, and conversion optimization.",
-    updated: "2026-07-03" 
-  },
-  { 
-    name: "WordPress", 
-    group: "Enterprise & Web Platforms", 
-    lang: "PHP",
-    desc: "Bespoke high-performance WordPress core architecture, custom theme systems, and enterprise security modules.",
-    updated: "2025-01-15" 
-  }
-];
-
-const LANG_COLORS = {
-  Python: "#3572A5", 
-  JavaScript: "#f1e05a", 
-  TypeScript: "#3178c6", 
-  Rust: "#dea584",
-  C: "#555555", 
-  Shell: "#89e051", 
-  HTML: "#e34c26", 
-  PHP: "#4F5D95"
-};
-
-const GROUP_ORDER = [
-  "Cognitive Core & Agentic AI",
-  "Security & Model Governance",
-  "Systems & Infrastructure",
-  "Enterprise & Web Platforms"
-];
-
-function timeAgo(dateStr) {
-  const then = new Date(dateStr);
-  const days = Math.floor((Date.now() - then.getTime()) / 86400000);
-  if (days < 30) return days + "d ago";
-  const months = Math.floor(days / 30);
-  if (months < 12) return months + "mo ago";
-  return Math.floor(months / 12) + "y ago";
-}
-
-function escapeHtml(str) {
-  const d = document.createElement('div');
-  d.textContent = str;
-  return d.innerHTML;
-}
-
-function renderCard(r) {
-  const dot = LANG_COLORS[r.lang] || "#4b5563";
-  return `
-    <a class="repo-card" href="https://github.com/axion-project/${r.name}" target="_blank" rel="noopener noreferrer">
-      <div class="repo-card-top">
-        <span class="repo-name mono">${escapeHtml(r.name)}</span>
-        <span class="repo-arrow">&#8599;</span>
-      </div>
-      <p class="repo-desc">${escapeHtml(r.desc)}</p>
-      <div class="repo-meta">
-        <span class="repo-lang">${r.lang ? `<span class="lang-dot" style="background:${dot}"></span>${escapeHtml(r.lang)}` : "&mdash;"}</span>
-        <span class="repo-updated">Updated ${timeAgo(r.updated)}</span>
-      </div>
-    </a>
-  `;
-}
-
-function renderAll(filter) {
-  const root = document.getElementById('repo-root');
-  const groups = filter === 'all' ? GROUP_ORDER : GROUP_ORDER.filter(g => g === filter);
-  
-  root.innerHTML = groups.map(g => {
-    const items = REPOS.filter(r => r.group === g);
-    if (!items.length) return '';
-    return `
-      <div class="repo-group">
-        <div class="repo-group-label">${escapeHtml(g)} <span class="filter-count">${items.length}</span></div>
-        <div class="repo-grid">${items.map(renderCard).join('')}</div>
-      </div>
-    `;
-  }).join('');
-}
-
-function renderFilters() {
-  const bar = document.getElementById('filter-bar');
-  const counts = {};
-  REPOS.forEach(r => counts[r.group] = (counts[r.group] || 0) + 1);
-  const chips = ['all', ...GROUP_ORDER];
-  
-  bar.innerHTML = chips.map(c => {
-    const label = c === 'all' ? 'All Systems' : c;
-    const count = c === 'all' ? REPOS.length : counts[c];
-    return `<button class="filter-chip${c === 'all' ? ' active' : ''}" data-filter="${escapeHtml(c)}">${escapeHtml(label)} <span class="filter-count">${count}</span></button>`;
-  }).join('');
-
-  bar.querySelectorAll('.filter-chip').forEach(btn => {
-    btn.addEventListener('click', () => {
-      bar.querySelectorAll('.filter-chip').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderAll(btn.dataset.filter);
-    });
-  });
-}
-
 document.getElementById('year').textContent = new Date().getFullYear();
 document.getElementById('footer-updated').textContent = 'Snapshot: ' + new Date().toISOString().slice(0, 10);
-renderFilters();
-renderAll('all');
 </script>
 
 </body>
